@@ -1,0 +1,96 @@
+/* Unseen Struggles — shared glass finish
+   Load AFTER style.css or each page's embedded <style>.
+   This layer changes surfaces and motion only; layout and text colours stay intact. */
+:root {
+    --us-glass-shadow: 0 10px 32px rgba(25, 59, 58, .075),
+                      inset 0 1px 0 rgba(255, 255, 255, .81),
+                      inset 0 0 0 1px rgba(255, 255, 255, .32);
+    --us-glass-blur: 12px;
+    --us-glass-hover: 0 16px 38px rgba(25, 59, 58, .12),
+                       inset 0 1px 0 rgba(255, 255, 255, .88);
+}
+
+/* A quiet, green-tinted canvas behind the original colour palette. */
+html.us-glass-enabled body.us-glass-canvas {
+    background-image:
+        radial-gradient(ellipse at 7% 14%, rgba(99,166,154,.21), transparent 42%),
+        radial-gradient(ellipse at 94% 53%, rgba(180,218,199,.34), transparent 48%),
+        radial-gradient(ellipse at 12% 91%, rgba(99,166,154,.13), transparent 44%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* The script derives these two variables from each element's original background. */
+html.us-glass-enabled .us-glass-surface {
+    background-color: var(--us-glass-bg) !important;
+    background-image: var(--us-glass-image, none) !important;
+    box-shadow: var(--us-glass-shadow);
+}
+
+/* Blur is used on small tiles only; not on entire sections, menus or dialogs. */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    html.us-glass-enabled .us-glass-tile {
+        -webkit-backdrop-filter: blur(var(--us-glass-blur)) saturate(115%);
+        backdrop-filter: blur(var(--us-glass-blur)) saturate(115%);
+    }
+}
+html.us-glass-enabled .us-glass-section {
+    background-color: var(--us-glass-bg) !important;
+    background-image: var(--us-glass-image, none) !important;
+}
+html.us-glass-enabled .us-glass-header {
+    background-color: var(--us-glass-bg) !important;
+    background-image: var(--us-glass-image, none) !important;
+    box-shadow: 0 4px 18px rgba(25,59,58,.055);
+}
+
+/* Preserve the fixed/sticky behaviour of the original navigation. */
+html.us-glass-enabled .us-glass-header {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* Replace the old reveal/float styling only after the new script starts. */
+html.us-glass-enabled .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+html.us-glass-enabled .explore-card {
+    animation: none !important;
+    opacity: 1 !important;
+}
+
+/* Smooth hover without touching buttons, inputs, charts or their colours. */
+@media (hover: hover) and (pointer: fine) {
+    html.us-glass-enabled .us-glass-lift {
+        transition: box-shadow .32s ease, translate .32s cubic-bezier(.2,.75,.25,1);
+    }
+    html.us-glass-enabled .us-glass-lift:hover {
+        translate: 0 -4px;
+        box-shadow: var(--us-glass-hover);
+    }
+}
+/* Native anchor scroll only: no wheel/touch interception or scroll hijacking. */
+html.us-glass-enabled { scroll-behavior: smooth; }
+html.us-glass-enabled :is(section[id],details[id],article[id]) { scroll-margin-top: 24px; }
+
+@media (max-width: 768px) {
+    :root { --us-glass-blur: 5px; }
+    html.us-glass-enabled body.us-glass-canvas { background-attachment: scroll; }
+    html.us-glass-enabled .us-glass-tile {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.us-glass-enabled { scroll-behavior: auto; }
+    html.us-glass-enabled .us-glass-lift,
+    html.us-glass-enabled .reveal {
+        transition: none !important;
+        animation: none !important;
+        translate: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+    }
+}

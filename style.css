@@ -2764,3 +2764,357 @@ footer p {
     stroke-linejoin: round;
     flex-shrink: 0;
 }
+/* ================================= */
+/* TEAM AND REFLECTION               */
+/* ================================= */
+
+.project-team {
+    padding: 90px 8%;
+    background: #F5F8F6;
+}
+
+/* Team Members */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+.team-card {
+    background: white;
+    border: 1px solid #DCE9E5;
+    border-radius: 18px;
+    padding: 35px 20px;
+    text-align: center;
+    min-width: 0;
+    box-shadow: 0 8px 25px rgba(40,93,85,0.05);
+    transition: all 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    border-color: #63A69A;
+}
+
+/* Initials Avatar */
+
+.team-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #E3EEE8;
+    color: #285D55;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 auto 22px;
+    transition: all 0.3s ease;
+}
+
+.team-card:hover .team-avatar {
+    background: #285D55;
+    color: white;
+    transform: scale(1.08);
+}
+
+.team-card h3 {
+    color: #193B3A;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.team-card p {
+    font-size: 13px;
+    color: #60716C;
+}
+
+/* Academic Supervisor */
+
+.team-supervisor {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: #E3EEE8;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.team-supervisor svg {
+    width: 38px;
+    height: 38px;
+    color: #285D55;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.team-supervisor span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #438F85;
+    font-weight: bold;
+}
+
+.team-supervisor h3 {
+    font-size: 25px;
+    color: #285D55;
+    margin: 12px 0;
+}
+
+.team-supervisor p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #60716C;
+}
+
+/* Reflection Section */
+
+.project-reflection {
+    max-width: 1100px;
+    margin: 80px auto 0;
+}
+
+.reflection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.reflection-card {
+    background: white;
+    border: 1px solid #DCE9E5;
+    border-radius: 18px;
+    padding: 30px;
+    min-width: 0;
+    transition: all 0.3s ease;
+}
+
+.reflection-card:hover {
+    transform: translateY(-5px);
+    border-color: #63A69A;
+    box-shadow: 0 8px 25px rgba(40,93,85,0.08);
+}
+
+/* Reflection Icons */
+
+.reflection-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    background: #E3EEE8;
+    color: #285D55;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.reflection-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.reflection-card:hover .reflection-icon {
+    background: #285D55;
+    color: white;
+}
+
+.reflection-card h3 {
+    font-size: 21px;
+    color: #285D55;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.reflection-card p {
+    font-size: 15px;
+    color: #60716C;
+    line-height: 1.8;
+}
+
+/* Closing Message */
+
+.team-closing {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 25px;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #193B3A,
+        #397E72
+    );
+    text-align: center;
+}
+
+.team-closing span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #C9E2DA;
+}
+
+.team-closing h3 {
+    font-size: clamp(22px, 4vw, 30px);
+    color: white;
+    margin: 10px 0;
+}
+
+.team-closing p {
+    font-size: 14px;
+    color: #C9E2DA;
+    line-height: 1.7;
+}
+
+/* Prevent Text Overflow */
+
+.project-team h3,
+.project-team p {
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .project-team {
+        padding: 60px 5%;
+    }
+
+    .team-grid,
+    .reflection-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .team-card,
+    .reflection-card {
+        padding: 25px;
+    }
+
+    .team-supervisor h3 {
+        font-size: 21px;
+    }
+
+    .project-reflection {
+        margin-top: 60px;
+    }
+
+    .reflection-card h3 {
+        font-size: 19px;
+    }
+
+    .reflection-card p {
+        font-size: 14px;
+    }
+
+}
+/* ============ RESEARCH LIBRARY PREVIEW ============ */
+
+.reference-preview {
+    max-width: 1100px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 45px 25px;
+    text-align: center;
+    background: #E3EEE8;
+    border: 1px solid #D2E3DB;
+    border-radius: 20px;
+}
+
+.reference-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    background: #ffffff;
+    color: #285D55;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reference-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #285D55;
+}
+
+.reference-preview h2 {
+    font-size: 30px;
+    color: #193B3A;
+    margin: 12px 0;
+}
+
+.reference-preview p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: #60716C;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.reference-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: #285D55;
+    color: #ffffff;
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.reference-btn:hover {
+    background: #193B3A;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+
+    .reference-preview {
+        padding: 30px 18px;
+        margin: 35px auto;
+    }
+
+    .reference-preview h2 {
+        font-size: 23px;
+    }
+
+    .reference-preview p {
+        font-size: 14px;
+    }
+
+    .reference-btn {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+}

@@ -9,6 +9,8 @@
     <title>Our Project | Unseen Struggles</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="glass.css">
+<script src="glass.js" defer></script>
 </head>
 
 <body>
@@ -383,10 +385,9 @@
                     Python supported our statistical analysis.
                 </p>
 
-                <a href="#project-statistics"
-                   class="methodology-link">
-                    Explore Statistical Methods →
-                </a>
+                <a href="statistics.html" class="primary-btn">
+    Explore Statistics →
+</a>
 
             </div>
 
@@ -417,187 +418,6 @@
 
 </section>
 
-<!-- Statistical Methods and Python -->
-
-<section class="project-statistics" id="project-statistics">
-
-    <div class="project-heading">
-
-        <p class="tagline">BEHIND THE DATA</p>
-
-        <h2>Statistical Methods & Python</h2>
-
-        <p>
-            Understand the science behind our findings
-            and explore how statistical analysis
-            can be performed using Python.
-        </p>
-
-    </div>
-
-    <div class="statistics-workspace">
-
-        <div class="statistics-menu">
-
-            <h3>Explore Methods</h3>
-
-            <button type="button" class="stat-method active"
-                    data-method="descriptive">
-                01. Descriptive Statistics
-            </button>
-
-            <button type="button" class="stat-method"
-                    data-method="shapiro">
-                02. Shapiro–Wilk Test
-            </button>
-
-            <button type="button" class="stat-method"
-                    data-method="mannwhitney">
-                03. Mann–Whitney U Test
-            </button>
-
-            <button type="button" class="stat-method"
-                    data-method="kruskal">
-                04. Kruskal–Wallis Test
-            </button>
-
-        </div>
-
-        <div class="statistics-detail">
-
-            <span class="statistics-label">
-                UNDERSTANDING THE METHOD
-            </span>
-
-            <h3 id="statTitle"></h3>
-
-            <h4>What is it?</h4>
-            <p id="statDescription"></p>
-
-            <h4>How does it work?</h4>
-            <p id="statWorking"></p>
-
-            <h4>Why did we use it?</h4>
-            <p id="statPurpose"></p>
-
-            <div class="stat-research-result">
-
-                <span>OUR RESEARCH RESULT</span>
-
-                <h4 id="statResult"></h4>
-
-                <p id="statInterpretation"></p>
-
-            </div>
-
-            <h4>Python Implementation</h4>
-
-            <p>
-                Explore the following example to understand
-                how this method can be implemented in Python.
-            </p>
-
-            <div class="python-viewer">
-
-                <div class="python-toolbar">
-
-                    <div class="editor-dots">
-                        <i></i>
-                        <i></i>
-                        <i></i>
-                    </div>
-
-                    <span>analysis.py</span>
-
-                    <button type="button" id="copyPython">
-                        Copy Code
-                    </button>
-
-                </div>
-
-                <pre><code id="pythonCode"></code></pre>
-
-            </div>
-
-            <h4>Understanding the Code</h4>
-
-            <p id="statCodeExplanation"></p>
-
-            <h4>Limitations</h4>
-
-            <p id="statLimitations"></p>
-
-            <p class="python-note">
-                These educational Python examples use synthetic
-                data, not actual participant responses.
-                Example outputs may differ from the reported
-                research results.
-            </p>
-
-        </div>
-
-    </div>
-
-    <!-- Interactive P-value Explorer -->
-
-    <div class="pvalue-explorer">
-
-        <p class="tagline">INTERACTIVE LEARNING</p>
-
-        <h2>Understanding the p-value</h2>
-
-        <p>
-            A p-value measures how incompatible the observed
-            results are with a specified null hypothesis.
-            Our study used a significance level of 0.05.
-        </p>
-
-        <div class="pvalue-display" id="pValueDisplay">
-            p = 0.0039
-        </div>
-
-        <input type="range"
-               id="pValueSlider"
-               min="0"
-               max="0.1"
-               step="0.0001"
-               value="0.0039"
-               aria-label="Explore p-value">
-
-        <div class="pvalue-scale">
-            <span>0.00</span>
-            <span>0.05</span>
-            <span>0.10</span>
-        </div>
-
-        <div class="pvalue-track">
-            <div class="pvalue-significant"></div>
-            <div class="pvalue-not-significant"></div>
-        </div>
-
-        <div class="pvalue-legend">
-            <span>Statistically significant</span>
-            <span>Not statistically significant</span>
-        </div>
-
-        <div class="pvalue-feedback" id="pValueFeedback">
-
-            <h3 id="pValueStatus"></h3>
-
-            <p id="pValueExplanation"></p>
-
-        </div>
-
-        <p class="python-note">
-            Statistical significance does not necessarily
-            imply practical importance or causation.
-            A non-significant result does not prove that
-            no difference exists.
-        </p>
-
-    </div>
-
-</section>
 <!-- Social Engagement and Research Ethics -->
 
 <section class="project-ethics" id="project-ethics">
@@ -944,7 +764,265 @@ Download
     </div>
 
 </section>
+<!-- Team and Reflection -->
 
+<section class="project-team" id="project-team">
+
+    <div class="project-heading">
+
+        <p class="tagline">THE PEOPLE BEHIND THE PROJECT</p>
+
+        <h2>Meet Our Team</h2>
+
+        <p>
+            28th Batch | Faculty of Engineering |
+            University of Ruhuna
+        </p>
+
+    </div>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+
+            <div class="team-avatar">DM</div>
+
+            <h3>M. D. D. S. Mohottige</h3>
+
+            <p>Project Member</p>
+
+        </div>
+
+        <div class="team-card">
+
+            <div class="team-avatar">YM</div>
+
+            <h3>S. H. Y. K. Moragoda</h3>
+
+            <p>Project Member</p>
+
+        </div>
+
+        <div class="team-card">
+
+            <div class="team-avatar">SM</div>
+
+            <h3>M. A. D. S. S. Mudannayaka</h3>
+
+            <p>Project Member</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Academic Supervisor -->
+
+    <div class="team-supervisor">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c4 3 8 3 12 0v-5"/>
+            <path d="M22 10v7"/>
+
+        </svg>
+
+        <span>ACADEMIC SUPERVISOR</span>
+
+        <h3>Ms. Ayesha Ilangaweera</h3>
+
+        <p>
+            With sincere appreciation for her guidance,
+            constructive feedback and continuous support
+            throughout our research journey.
+        </p>
+
+    </div>
+
+
+    <!-- Project Reflection -->
+
+    <div class="project-reflection">
+
+        <div class="project-heading">
+
+            <p class="tagline">OUR LEARNING JOURNEY</p>
+
+            <h2>What We Learned</h2>
+
+            <p>
+                This project was an opportunity to grow
+                both academically and personally.
+            </p>
+
+        </div>
+
+        <div class="reflection-grid">
+
+            <!-- Reflection 01 -->
+
+            <div class="reflection-card">
+
+                <div class="reflection-icon">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+                        <path d="M3 12h5l2-4 3 8 2-4h6"/>
+                    </svg>
+
+                </div>
+
+                <h3>Understanding Mental Health</h3>
+
+                <p>
+                    We gained a deeper understanding of
+                    academic pressure, heavy workloads,
+                    examination stress and their relationship
+                    with students' emotional well-being.
+                </p>
+
+            </div>
+
+
+            <!-- Reflection 02 -->
+
+            <div class="reflection-card">
+
+                <div class="reflection-icon">
+
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+
+                </div>
+
+                <h3>Research & Teamwork</h3>
+
+                <p>
+                    Organising data and presenting sensitive
+                    research findings helped us improve our
+                    communication, collaboration and ability
+                    to balance scientific facts with empathy.
+                </p>
+
+            </div>
+
+
+            <!-- Reflection 03 -->
+
+            <div class="reflection-card">
+
+                <div class="reflection-icon">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="m8 6-6 6 6 6"/>
+                        <path d="m16 6 6 6-6 6"/>
+                        <path d="m14 4-4 16"/>
+                    </svg>
+
+                </div>
+
+                <h3>Technical Development</h3>
+
+                <p>
+                    Working with research data strengthened
+                    our analytical skills and introduced us
+                    to Python-based statistical analysis
+                    and website development.
+                </p>
+
+            </div>
+
+
+            <!-- Reflection 04 -->
+
+            <div class="reflection-card">
+
+                <div class="reflection-icon">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 22V12"/>
+                        <path d="M12 15C5 15 3 11 3 6c5 0 9 2 9 9z"/>
+                        <path d="M12 12c0-6 4-9 9-9 0 5-3 9-9 9z"/>
+                    </svg>
+
+                </div>
+
+                <h3>Personal Growth</h3>
+
+                <p>
+                    The project encouraged us to reflect
+                    on our own university experiences and
+                    recognise the importance of healthy
+                    study habits, peer awareness and
+                    open conversations about mental health.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Closing Message -->
+
+    <div class="team-closing">
+
+        <span>OUR JOURNEY</span>
+
+        <h3>More than just a mini project.</h3>
+
+        <p>
+            A journey of learning, understanding
+            and caring for one another.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="reference-preview" id="project-references">
+
+    <div class="reference-icon">
+        <svg width="32" height="32"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.2"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <path d="M12 7v14"/>
+            <path d="M12 7C9 3 5 3 2 4v15c4-1 7 0 10 2"/>
+            <path d="M12 7c3-4 7-4 10-3v15c-4-1-7 0-10 2"/>
+        </svg>
+    </div>
+
+    <span class="reference-label">
+        RESEARCH & EVIDENCE
+    </span>
+
+    <h2>Literature Review & References</h2>
+
+    <p>
+        Explore the academic literature, research findings
+        and scientific evidence that informed our project
+        on university students' mental wellbeing.
+    </p>
+
+    <a href="references.html" class="reference-btn">
+        Explore Research Library
+        <span aria-hidden="true">→</span>
+    </a>
+
+</section>
 </main>
 
 <script src="animation.js"></script>
